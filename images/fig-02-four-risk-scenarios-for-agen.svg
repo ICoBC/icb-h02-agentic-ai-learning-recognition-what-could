@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Four risk scenarios for agents and credentials</title>
+  <desc>Four labelled boxes in a two by two grid. Fabricated credentials, persistent agent access, identity spoofing and actions beyond the mandate. Each box names the question to ask. A navy circle with three open arcs in the centre stands for recognition and trust.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="30" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="50" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">1. Fabricated credentials</text>
+  <text x="50" y="95" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: can the verifier check</text>
+  <text x="50" y="117" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">the issuer's signature and status?</text>
+  <rect x="440" y="30" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="460" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">2. Persistent agent access</text>
+  <text x="460" y="95" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: when does the permission</text>
+  <text x="460" y="117" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">end and what is removed?</text>
+  <rect x="30" y="250" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="50" y="282" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">3. Identity spoofing</text>
+  <text x="50" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: is the presenter the holder</text>
+  <text x="50" y="337" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">or authorised by the holder?</text>
+  <rect x="440" y="250" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="460" y="282" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">4. Actions beyond the mandate</text>
+  <text x="460" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: what exactly was the agent</text>
+  <text x="460" y="337" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">allowed to do?</text>
+  <circle cx="400" cy="225" r="34" fill="#02375B"/>
+  <path d="M 372 205 A 34 34 0 0 1 428 205" fill="none" stroke="#B1CF37" stroke-width="2" transform="translate(0,-14)"/>
+  <path d="M 440 215 A 40 40 0 0 1 440 237" fill="none" stroke="#F78222" stroke-width="2"/>
+  <path d="M 366 240 A 40 40 0 0 0 380 258" fill="none" stroke="#5DCAE7" stroke-width="2" transform="translate(-2,0)"/>
+</svg>

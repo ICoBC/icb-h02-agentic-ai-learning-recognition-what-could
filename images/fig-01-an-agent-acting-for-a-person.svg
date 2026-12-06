@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>An agent acting for a person with a scoped, time-limited permission</title>
+  <desc>A person on the left grants a delegation to an AI agent in the centre. The delegation has a scope and an end time. The agent presents a credential from an issuer to a verifier on the right. The credential and the delegation are shown as two separate items.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
+  <rect x="30" y="150" width="170" height="110" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="115" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Person</text>
+  <text x="115" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">holder and principal</text>
+  <rect x="315" y="150" width="170" height="110" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">AI agent</text>
+  <text x="400" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">acts on request</text>
+  <rect x="600" y="150" width="170" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="685" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Verifier</text>
+  <text x="685" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">employer or service</text>
+  <line x1="200" y1="205" x2="313" y2="205" stroke="#02375B" stroke-width="2"/>
+  <polygon points="313,205 303,199 303,211" fill="#02375B"/>
+  <line x1="485" y1="205" x2="598" y2="205" stroke="#02375B" stroke-width="2"/>
+  <polygon points="598,205 588,199 588,211" fill="#02375B"/>
+  <rect x="205" y="60" width="205" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="307" y="88" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Delegation</text>
+  <text x="307" y="110" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">scope + end time</text>
+  <rect x="430" y="300" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="530" y="328" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Credential</text>
+  <text x="530" y="350" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">issued by a provider</text>
+  <line x1="530" y1="300" x2="530" y2="263" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="115" y="320" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Grants permission</text>
+  <text x="400" y="420" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">The delegation and the credential are two different things.</text>
+</svg>

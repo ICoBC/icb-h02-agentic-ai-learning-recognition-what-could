@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Proof of achievement and authorisation to act are separate questions</title>
+  <desc>Two columns. The left column, proof of achievement, is about the past and is answered by the credential and its issuer. The right column, authorisation to act, is about the present and is answered by a delegation or a rule. A decision box below combines both answers and names an accountable person.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="340" height="190" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="210" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Proof of achievement</text>
+  <text x="210" y="110" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">About the past</text>
+  <text x="210" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Genuine, current, suitable issuer</text>
+  <text x="210" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Answered by the credential</text>
+  <rect x="420" y="40" width="340" height="190" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="590" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Authorisation to act</text>
+  <text x="590" y="110" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">About the present</text>
+  <text x="590" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Who, what, until when</text>
+  <text x="590" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Answered by a delegation or rule</text>
+  <line x1="210" y1="230" x2="210" y2="290" stroke="#02375B" stroke-width="2"/>
+  <line x1="590" y1="230" x2="590" y2="290" stroke="#02375B" stroke-width="2"/>
+  <line x1="210" y1="290" x2="590" y2="290" stroke="#02375B" stroke-width="2"/>
+  <line x1="400" y1="290" x2="400" y2="310" stroke="#02375B" stroke-width="2"/>
+  <rect x="220" y="310" width="360" height="100" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="348" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Decision by a named person</text>
+  <text x="400" y="378" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">Both answers are needed</text>
+</svg>

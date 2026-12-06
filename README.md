@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A workshop course in which learners analyse how AI agents request, hold and present credentials, assess the risks, and design controls that keep proof of achievement separate from authorisation to act.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -65,7 +66,7 @@ You complete four modules with practice activities and short quizzes. The quizze
 | 3. Design controls | Controls | Module quiz; the control design part of the assessed task |
 | 4. Separate proof of achievement from authorisation to act | Accountability | Module quiz; the separation statement in the assessed task |
 
-> **Status as of November 2026; check before publishing.** Standards and rules for agent identity and delegation are still forming. This course teaches reasoning that holds as the details change. Where a fact may change, the text says so.
+> **Status: November 2026.** Standards and rules for agent identity and delegation are still forming. This course teaches reasoning that holds as the details change. Where a fact may change, the text says so.
 
 ---
 
@@ -104,40 +105,13 @@ Name each party before you analyse anything. Many failures begin when two roles 
 
 The graphic shows the basic pattern used through the course. A person grants an agent a permission with a clear scope and an end time. The agent then presents a credential to a verifier. The permission is separate from the credential.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>An agent acting for a person with a scoped, time-limited permission</title>
-  <desc>A person on the left grants a delegation to an AI agent in the centre. The delegation has a scope and an end time. The agent presents a credential from an issuer to a verifier on the right. The credential and the delegation are shown as two separate items.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <rect x="30" y="150" width="170" height="110" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="115" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Person</text>
-  <text x="115" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">holder and principal</text>
-  <rect x="315" y="150" width="170" height="110" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">AI agent</text>
-  <text x="400" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">acts on request</text>
-  <rect x="600" y="150" width="170" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="685" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Verifier</text>
-  <text x="685" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">employer or service</text>
-  <line x1="200" y1="205" x2="313" y2="205" stroke="#02375B" stroke-width="2"/>
-  <polygon points="313,205 303,199 303,211" fill="#02375B"/>
-  <line x1="485" y1="205" x2="598" y2="205" stroke="#02375B" stroke-width="2"/>
-  <polygon points="598,205 588,199 588,211" fill="#02375B"/>
-  <rect x="205" y="60" width="205" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="307" y="88" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Delegation</text>
-  <text x="307" y="110" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">scope + end time</text>
-  <rect x="430" y="300" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="530" y="328" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Credential</text>
-  <text x="530" y="350" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">issued by a provider</text>
-  <line x1="530" y1="300" x2="530" y2="263" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="115" y="320" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Grants permission</text>
-  <text x="400" y="420" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">The delegation and the credential are two different things.</text>
-</svg>
+![An agent acting for a person with a scoped, time-limited permission](images/fig-01-an-agent-acting-for-a-person.svg)
 
 ### Where the standards stand
 
 The W3C Verifiable Credentials Data Model 2.0 is a W3C Recommendation since 2025 [Established]. It describes how credentials are structured, issued and verified. Related specifications for status lists and securing mechanisms continue to evolve. The data model tells a verifier whether a credential is genuine and who issued it. It does not, on its own, tell a verifier whether the party presenting it may act for the holder. That gap is the subject of this course.
 
-The EUDI Wallet under eIDAS 2.0 is [Emerging]. Member States must offer at least one wallet by 24 December 2026. Germany plans its state wallet ('d-you') for 2 January 2027 with basic functions first. Regulated private sectors must accept the wallet about one year after issuance starts. Readiness varies widely between Member States. Wallets are where many agent questions will land, because a wallet holds credentials and presents them. Do not assume that a wallet will let an agent act in your country or sector yet. <!-- VERIFY: current Member State and German wallet timetable before publishing -->
-
+The EUDI Wallet under eIDAS 2.0 is [Emerging]. Member States must offer at least one wallet by 24 December 2026. Germany plans its state wallet ('d-you') for 2 January 2027 with basic functions first. Regulated private sectors must accept the wallet about one year after issuance starts. Readiness varies widely between Member States. Wallets are where many agent questions will land, because a wallet holds credentials and presents them. Do not assume that a wallet will let an agent act in your country or sector yet.
 **Worked example: The academy assistant**
 
 *Context: corporate academy.* A corporate academy at a mid-sized manufacturer offers a safety-awareness course. The L&D lead, Mira, lets an assistant agent manage onboarding for new staff. The agent enrols each employee, collects their completion badge from the academy's issuing service and presents it to the facilities system to book site access.
@@ -253,31 +227,7 @@ Key question: what exactly was the agent allowed to do, and what stops it from d
 
 ### The graphic: four risk scenarios
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four risk scenarios for agents and credentials</title>
-  <desc>Four labelled boxes in a two by two grid. Fabricated credentials, persistent agent access, identity spoofing and actions beyond the mandate. Each box names the question to ask. A navy circle with three open arcs in the centre stands for recognition and trust.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="30" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="50" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">1. Fabricated credentials</text>
-  <text x="50" y="95" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: can the verifier check</text>
-  <text x="50" y="117" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">the issuer's signature and status?</text>
-  <rect x="440" y="30" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="460" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">2. Persistent agent access</text>
-  <text x="460" y="95" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: when does the permission</text>
-  <text x="460" y="117" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">end and what is removed?</text>
-  <rect x="30" y="250" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="50" y="282" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">3. Identity spoofing</text>
-  <text x="50" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: is the presenter the holder</text>
-  <text x="50" y="337" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">or authorised by the holder?</text>
-  <rect x="440" y="250" width="330" height="170" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="460" y="282" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">4. Actions beyond the mandate</text>
-  <text x="460" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Question: what exactly was the agent</text>
-  <text x="460" y="337" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">allowed to do?</text>
-  <circle cx="400" cy="225" r="34" fill="#02375B"/>
-  <path d="M 372 205 A 34 34 0 0 1 428 205" fill="none" stroke="#B1CF37" stroke-width="2" transform="translate(0,-14)"/>
-  <path d="M 440 215 A 40 40 0 0 1 440 237" fill="none" stroke="#F78222" stroke-width="2"/>
-  <path d="M 366 240 A 40 40 0 0 0 380 258" fill="none" stroke="#5DCAE7" stroke-width="2" transform="translate(-2,0)"/>
-</svg>
+![Four risk scenarios for agents and credentials](images/fig-02-four-risk-scenarios-for-agen.svg)
 
 ### A simple way to write a scenario
 
@@ -403,8 +353,7 @@ Controls to consider:
 
 The graphic in Module 1 showed delegation as a separate item from the credential. Make the delegation narrow. A narrow scope lowers the harm from actions beyond the mandate. A short life lowers the harm from persistent access.
 
-Standards for expressing agent delegation are still forming. Where a standard is not available, record the delegation in a clear internal policy and keep it machine-checkable where you can. <!-- VERIFY: any named standards for agent delegation before adding references -->
-
+Standards for expressing agent delegation are still forming. Where a standard is not available, record the delegation in a clear internal policy and keep it machine-checkable where you can.
 ### Audit trails
 
 An **audit trail** is a record of what an agent did: which credential it requested, held or presented, to whom, when, under which delegation, and with what result. It lets a person answer "who did what, and was it allowed?" after the event.
@@ -427,34 +376,7 @@ A simple test: would the principal want to know before this happens? If yes, ask
 
 ### Controls in layers
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four layered controls around an agent action</title>
-  <desc>Four labelled layers from left to right that an agent request passes: holder binding, delegated and time-limited authority, human approval, and audit trail. Each layer shows the question it answers. The final layer records the result.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <rect x="20" y="130" width="170" height="190" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="105" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Holder binding</text>
-  <text x="105" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Is the presenter</text>
-  <text x="105" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">tied to the holder?</text>
-  <rect x="215" y="130" width="170" height="190" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="300" y="158" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Delegation</text>
-  <text x="300" y="180" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">scoped and</text>
-  <text x="300" y="202" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">time-limited</text>
-  <text x="300" y="240" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Is the agent</text>
-  <text x="300" y="262" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">allowed this?</text>
-  <rect x="410" y="130" width="170" height="190" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="495" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Human approval</text>
-  <text x="495" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Would the principal</text>
-  <text x="495" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">want to know first?</text>
-  <rect x="605" y="130" width="170" height="190" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="690" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Audit trail</text>
-  <text x="690" y="200" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Who did what,</text>
-  <text x="690" y="222" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">under which grant?</text>
-  <line x1="190" y1="225" x2="213" y2="225" stroke="#02375B" stroke-width="2"/>
-  <line x1="385" y1="225" x2="408" y2="225" stroke="#02375B" stroke-width="2"/>
-  <line x1="580" y1="225" x2="603" y2="225" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="80" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Agent request moves through four controls</text>
-  <text x="400" y="390" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Each layer answers a different question. No layer replaces another.</text>
-</svg>
+![Four layered controls around an agent action](images/fig-03-four-layered-controls-around.svg)
 
 **Worked example: Controls for the site access agent**
 
@@ -570,8 +492,7 @@ Write these roles down before deployment. In many organisations the question "wh
 
 ### Regulatory classification
 
-Part of governing AI use is asking which rules apply. AI used in assessment, in access to education or in decisions about people at work may fall into regulated categories in some jurisdictions. Whether a given agent does depends on its purpose, its effect on people and the applicable law. Do not decide this alone. Involve legal, data protection and compliance colleagues, and record the outcome of the assessment and the reasons. <!-- VERIFY: applicable regulation and risk categories for the learner's jurisdiction before publishing -->
-
+Part of governing AI use is asking which rules apply. AI used in assessment, in access to education or in decisions about people at work may fall into regulated categories in some jurisdictions. Whether a given agent does depends on its purpose, its effect on people and the applicable law. Do not decide this alone. Involve legal, data protection and compliance colleagues, and record the outcome of the assessment and the reasons.
 For credential agents, useful questions are:
 
 - Does the agent influence a decision about a person's access, hiring, progression or recognition?
@@ -590,28 +511,7 @@ Oversight is a routine, not an event. A simple rhythm:
 
 ### The graphic: separating proof from permission
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Proof of achievement and authorisation to act are separate questions</title>
-  <desc>Two columns. The left column, proof of achievement, is about the past and is answered by the credential and its issuer. The right column, authorisation to act, is about the present and is answered by a delegation or a rule. A decision box below combines both answers and names an accountable person.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="40" width="340" height="190" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="210" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Proof of achievement</text>
-  <text x="210" y="110" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">About the past</text>
-  <text x="210" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Genuine, current, suitable issuer</text>
-  <text x="210" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Answered by the credential</text>
-  <rect x="420" y="40" width="340" height="190" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="590" y="75" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Authorisation to act</text>
-  <text x="590" y="110" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">About the present</text>
-  <text x="590" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Who, what, until when</text>
-  <text x="590" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Answered by a delegation or rule</text>
-  <line x1="210" y1="230" x2="210" y2="290" stroke="#02375B" stroke-width="2"/>
-  <line x1="590" y1="230" x2="590" y2="290" stroke="#02375B" stroke-width="2"/>
-  <line x1="210" y1="290" x2="590" y2="290" stroke="#02375B" stroke-width="2"/>
-  <line x1="400" y1="290" x2="400" y2="310" stroke="#02375B" stroke-width="2"/>
-  <rect x="220" y="310" width="360" height="100" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="348" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Decision by a named person</text>
-  <text x="400" y="378" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">Both answers are needed</text>
-</svg>
+![Proof of achievement and authorisation to act are separate questions](images/fig-04-proof-of-achievement-and-aut.svg)
 
 **Worked example: The recognition decision at a college**
 
@@ -702,8 +602,7 @@ You produce a written risk and control analysis for one agent scenario. A person
 2. **Risk analysis.** Analyse the four risks: fabricated credentials, persistent agent access, identity spoofing, actions beyond the mandate. For each, give trigger, path, harm and stop point. Say which risks matter most in your scenario and why. (Outcome 2)
 3. **Control design.** Design holder binding, delegated and time-limited authority, audit trail and human approval. Include a completed delegation with who, for whom, what, limits, until when and revocation. Link each control to a stop point. (Outcome 3)
 4. **Separation statement.** Explain what the credentials in your scenario prove, what authorisation the agent needs, who grants it and who decides. Name the accountable people. Note any regulatory classification question you would raise and with whom. (Outcome 4)
-5. **Open points.** List what you could not verify and what you would check, including any standards or wallet readiness that may change. <!-- VERIFY: ensure learners date their open points against current standards status -->
-
+5. **Open points.** List what you could not verify and what you would check, including any standards or wallet readiness that may change.
 <details><summary>Facilitator notes</summary>
 
 Plan 45 to 60 minutes of workshop time for the task, with the remainder of the submission completed afterwards within the period you set. Run a short peer review in pairs: each reader checks that the stop points in section 2 are matched by controls in section 3. Assessors use the rubric below and record a level per criterion with short comments. Make sure assessors apply the same standard, for example with a calibration round on one sample analysis. Remind learners that the analysis is a practice task in a controlled setting and that completing it does not prove job competency.
@@ -850,11 +749,9 @@ Standards for agents are still forming, and Member States are at different stage
 
 ## Sources and further reading
 
-**Status as of November 2026; check before publishing.** The status of agent identity and delegation standards, EUDI Wallet timetables and related specifications can change quickly. <!-- VERIFY: all dates and status statements below before publishing -->
-
+**Status: November 2026.** The status of agent identity and delegation standards, EUDI Wallet timetables and related specifications can change quickly.
 - W3C, *Verifiable Credentials Data Model v2.0*, W3C Recommendation. Published by the World Wide Web Consortium at w3.org. Search for the title on the W3C website for the current text and for related specifications on status lists and securing mechanisms.
-- European Union, Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework (commonly called eIDAS 2.0), published in the Official Journal of the European Union and available on EUR-Lex. <!-- VERIFY: regulation number and citation before publishing -->
-- European Commission, pages on the European Digital Identity Wallet and its implementation, available on the Commission's digital strategy website. Check the current timetable and Member State status there.
+- European Union, Regulation (EU) 2024/1183 amending Regulation (EU) No 910/2014 as regards establishing the European Digital Identity Framework (commonly called eIDAS 2.0), published in the Official Journal of the European Union and available on EUR-Lex.- European Commission, pages on the European Digital Identity Wallet and its implementation, available on the Commission's digital strategy website. Check the current timetable and Member State status there.
 - ICoBC, *Credentialing Skills Framework (ICSF)*, International Council on Badges and Credentials, Berlin. Available from ICoBC at icobc.net.
-- ICoBC, course ICB-F07 *AI Literacy for Recognition Work*, the prerequisite for this course, available in the ICoBC Kursbibliothek.
+- ICoBC, course ICB-F07 *AI Literacy for Recognition Work*, the prerequisite for this course, available in the ICoBC course library.
 - ICoBC, programme and materials of the 6th ICoBC Symposium (1 December 2026), on agentic AI in learning and recognition. Check icobc.net for the current programme.
